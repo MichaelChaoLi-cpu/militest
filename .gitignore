@@ -1,0 +1,4 @@
+# MiliFrame local agent/runtime files
+.codex/
+.claude/
+.env

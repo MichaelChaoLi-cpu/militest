@@ -1,0 +1,8 @@
+[project]
+name = "militest"
+version = "0.0.1"
+dependencies = []
+
+authors = [
+  { name = "Mike C. Li"}
+]
