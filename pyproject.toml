@@ -1,7 +1,9 @@
 [project]
 name = "militest"
 version = "0.0.1"
-dependencies = []
+dependencies = [
+    "dvc>=3.67.1",
+]
 
 authors = [
   { name = "Mike C. Li"}
